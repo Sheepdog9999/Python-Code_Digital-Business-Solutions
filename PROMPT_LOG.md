@@ -77,6 +77,22 @@ results to `accuracy.json`, so the page can show them. Tested 30 baskets: the pa
 **Response:** Uploaded the demo page to GitHub. Later, the page itself started without errors, but no copy was running.
 Added `start_demo.bat`, which starts the page with a double-click. The Python code did not change.
 
+## Prompts 15-17
+> Yes, push the fix
+
+> [Attached two screenshots of the demo page] I don't think the dashboard's working properly still.
+
+> Add the note
+
+**Response:** Pushed the launcher. Checked the screenshot basket: the page was correct, but confidence ranking often suggests
+the two best sellers, and only 3 of the 7 items matched a rule. Added a note to `app.py` that shows which items matched.
+The model and suggestions did not change.
+
+## Prompt 18
+> Can you make the repository public and share the link with me? Also push the Coastline dataset on to the repository.
+
+**Response:** Added the Coastline files in `Coastline_Data`. The recommendation tool does not use them (see Prompt 2).
+
 ## Changes the group made to the AI's code
 
 | File and line | What we changed | Why |

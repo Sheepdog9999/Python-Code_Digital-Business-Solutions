@@ -42,6 +42,17 @@ if basket:
         with column.container(border=True):
             st.markdown(f"### {item}")
             st.caption(reason)
+
+    # Explain which items had a say. An item counts if it is on the IF side of a
+    # rule that fits this basket and suggests something not already in it.
+    chosen = set(basket)
+    fitting = [r for r in model["rules"] if r["if"] <= chosen and r["then"] not in chosen]
+    matched = [i for i in basket if any(i in r["if"] for r in fitting)]
+    unmatched = [i for i in basket if i not in matched]
+    if matched:
+        st.caption(f"Items with a matching rule: {', '.join(matched)}.")
+    if unmatched:
+        st.caption(f"No matching rule, so no effect on the suggestions: {', '.join(unmatched)}.")
 else:
     st.info("Add at least one item to get suggestions.")
 
