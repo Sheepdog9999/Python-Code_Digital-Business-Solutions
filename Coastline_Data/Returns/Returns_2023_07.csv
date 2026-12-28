@@ -1,0 +1,540 @@
+ReturnDate,SalesLineID,ReturnQty,Reason
+2023-07-30,439418,1,Faulty
+2023-07-06,439453,1,Faulty
+2023-07-22,439476,1,Changed mind
+2023-07-06,439511,2,Faulty
+2023-07-23,439519,2,Wrong size
+2023-07-11,439569,2,Changed mind
+2023-07-06,439574,2,Wrong size
+2023-07-14,439604,1,Faulty
+2023-07-14,439605,1,Changed mind
+2023-07-20,439606,2,Wrong size
+2023-07-28,439626,1,Damaged in transit
+2023-07-08,439634,1,Not as described
+2023-07-27,439644,1,Changed mind
+2023-07-03,439660,1,Not as described
+2023-07-12,439680,1,Changed mind
+2023-07-10,439681,1,Changed mind
+2023-07-30,439685,1,Changed mind
+2023-07-10,439708,1,Changed mind
+2023-07-09,439759,2,Wrong size
+2023-07-13,439776,1,Wrong size
+2023-07-17,439783,1,Changed mind
+2023-07-20,439820,1,Not as described
+2023-07-10,439846,2,Faulty
+2023-07-23,439862,1,Damaged in transit
+2023-07-18,439891,1,Faulty
+2023-07-11,439918,1,Changed mind
+2023-07-09,439941,1,Faulty
+2023-07-28,439951,1,Not as described
+2023-07-10,439952,1,Changed mind
+2023-07-13,439964,1,Changed mind
+2023-07-25,439972,1,Faulty
+2023-07-04,439978,1,Changed mind
+2023-07-26,439980,1,Changed mind
+2023-07-19,440008,1,Damaged in transit
+2023-07-15,440050,1,Not as described
+2023-07-26,440057,1,Wrong size
+2023-07-13,440066,1,Faulty
+2023-07-15,440103,1,Changed mind
+2023-07-27,440112,1,Wrong size
+2023-07-24,440128,1,Wrong size
+2023-07-03,440131,2,Damaged in transit
+2023-07-12,440138,1,Changed mind
+2023-07-20,440160,1,Wrong size
+2023-07-13,440163,1,Wrong size
+2023-07-17,440168,2,Faulty
+2023-07-19,440180,2,Not as described
+2023-07-12,440216,2,Wrong size
+2023-07-05,440223,1,Faulty
+2023-07-08,440282,2,Wrong size
+2023-07-07,440289,1,Wrong size
+2023-07-27,440318,2,Faulty
+2023-07-26,440348,1,Wrong size
+2023-07-29,440352,1,Wrong size
+2023-07-25,440454,1,Not as described
+2023-07-21,440455,1,Changed mind
+2023-07-30,440460,2,Faulty
+2023-07-30,440467,1,Wrong size
+2023-07-04,440480,2,Wrong size
+2023-07-28,440521,1,Changed mind
+2023-07-25,440532,1,Not as described
+2023-07-23,440538,1,Wrong size
+2023-07-11,440544,1,Wrong size
+2023-07-15,440550,2,Changed mind
+2023-07-04,440552,1,Not as described
+2023-07-22,440587,1,Damaged in transit
+2023-07-15,440671,1,Changed mind
+2023-07-29,440680,1,Changed mind
+2023-07-13,440707,1,Faulty
+2023-07-21,440793,1,Faulty
+2023-07-06,440800,1,Changed mind
+2023-07-25,440805,1,Wrong size
+2023-07-10,440809,1,Changed mind
+2023-07-11,440822,1,Faulty
+2023-07-13,440866,1,Changed mind
+2023-07-22,440906,2,Damaged in transit
+2023-07-31,440955,1,Wrong size
+2023-07-31,440976,1,Changed mind
+2023-07-29,440982,2,Faulty
+2023-07-29,441012,1,Wrong size
+2023-07-25,441049,1,Not as described
+2023-07-15,441062,1,Faulty
+2023-07-18,441103,2,Changed mind
+2023-07-16,441106,1,Not as described
+2023-07-28,441157,1,Wrong size
+2023-07-31,441174,2,Faulty
+2023-07-16,441175,1,Faulty
+2023-07-12,441214,1,Wrong size
+2023-07-17,441223,2,Changed mind
+2023-07-22,441247,1,Faulty
+2023-07-13,441252,1,Wrong size
+2023-07-22,441255,1,Wrong size
+2023-07-23,441268,1,Wrong size
+2023-07-24,441284,1,Wrong size
+2023-07-16,441293,2,Not as described
+2023-07-27,441311,1,Wrong size
+2023-07-27,441325,2,Wrong size
+2023-07-30,441345,1,Changed mind
+2023-07-09,441353,1,Changed mind
+2023-07-09,441357,1,Changed mind
+2023-07-20,441360,2,Changed mind
+2023-07-11,441384,1,Not as described
+2023-07-09,441433,1,Damaged in transit
+2023-07-17,441443,1,Wrong size
+2023-07-28,441471,1,Changed mind
+2023-07-05,441488,1,Not as described
+2023-07-14,441492,1,Changed mind
+2023-07-17,441512,1,Damaged in transit
+2023-07-30,441537,1,Faulty
+2023-07-10,441586,1,Wrong size
+2023-07-23,441619,2,Changed mind
+2023-07-22,441647,1,Changed mind
+2023-07-30,441685,1,Faulty
+2023-07-22,441695,1,Changed mind
+2023-07-14,441719,2,Not as described
+2023-07-17,441722,2,Faulty
+2023-07-19,441764,2,Not as described
+2023-07-22,441800,1,Faulty
+2023-07-14,441802,1,Faulty
+2023-07-20,441849,1,Wrong size
+2023-07-23,441875,1,Wrong size
+2023-07-19,441925,2,Changed mind
+2023-07-14,441932,1,Changed mind
+2023-07-29,441941,1,Faulty
+2023-07-10,441986,2,Faulty
+2023-07-20,441992,2,Wrong size
+2023-07-08,442000,2,Wrong size
+2023-07-15,442028,1,Changed mind
+2023-07-08,442039,2,Not as described
+2023-07-17,442064,1,Changed mind
+2023-07-14,442070,1,Wrong size
+2023-07-07,442079,1,Not as described
+2023-07-14,442092,1,Wrong size
+2023-07-13,442106,1,Wrong size
+2023-07-31,442156,1,Faulty
+2023-07-10,442161,1,Faulty
+2023-07-24,442192,1,Faulty
+2023-07-06,442249,1,Changed mind
+2023-07-14,442256,1,Changed mind
+2023-07-07,442262,1,Wrong size
+2023-07-13,442266,1,Wrong size
+2023-07-28,442282,1,Faulty
+2023-07-26,442373,1,Faulty
+2023-07-29,442431,1,Wrong size
+2023-07-10,442449,1,Wrong size
+2023-07-14,442480,2,Damaged in transit
+2023-07-27,442539,1,Changed mind
+2023-07-13,442569,2,Wrong size
+2023-07-25,442579,2,Faulty
+2023-07-25,442587,2,Wrong size
+2023-07-25,442620,1,Changed mind
+2023-07-13,442626,1,Faulty
+2023-07-12,442634,1,Not as described
+2023-07-18,442648,1,Changed mind
+2023-07-29,442671,1,Wrong size
+2023-07-07,442673,1,Changed mind
+2023-07-12,442687,1,Damaged in transit
+2023-07-12,442689,1,Wrong size
+2023-07-29,442757,1,Changed mind
+2023-07-22,442785,1,Changed mind
+2023-07-25,442787,1,Wrong size
+2023-07-16,442817,1,Faulty
+2023-07-11,442819,1,Changed mind
+2023-07-16,442838,1,Wrong size
+2023-07-16,442943,1,Wrong size
+2023-07-27,442961,2,Changed mind
+2023-07-24,442962,1,Not as described
+2023-07-26,442968,1,Changed mind
+2023-07-08,443009,1,Wrong size
+2023-07-11,443036,1,Wrong size
+2023-07-20,443051,1,Not as described
+2023-07-22,443075,1,Wrong size
+2023-07-23,443098,2,Not as described
+2023-07-20,443100,1,Wrong size
+2023-07-08,443124,1,Wrong size
+2023-07-31,443178,1,Faulty
+2023-07-30,443191,1,Wrong size
+2023-07-18,443207,1,Damaged in transit
+2023-07-15,443225,1,Wrong size
+2023-07-13,443246,1,Not as described
+2023-07-19,443265,1,Changed mind
+2023-07-21,443341,1,Damaged in transit
+2023-07-21,443451,1,Wrong size
+2023-07-15,443458,1,Faulty
+2023-07-21,443498,1,Damaged in transit
+2023-07-18,443556,1,Wrong size
+2023-07-23,443560,2,Not as described
+2023-07-27,443565,1,Wrong size
+2023-07-15,443582,2,Wrong size
+2023-07-15,443594,2,Faulty
+2023-07-16,443603,1,Wrong size
+2023-07-09,443617,1,Faulty
+2023-07-14,443622,1,Changed mind
+2023-07-16,443658,1,Wrong size
+2023-07-19,443697,1,Changed mind
+2023-07-21,443711,1,Changed mind
+2023-07-09,443783,1,Wrong size
+2023-07-20,443861,1,Wrong size
+2023-07-12,443912,1,Wrong size
+2023-07-29,443936,1,Wrong size
+2023-07-09,443952,1,Wrong size
+2023-07-20,443974,1,Wrong size
+2023-07-24,444036,1,Wrong size
+2023-07-18,444043,2,Not as described
+2023-07-26,444060,1,Faulty
+2023-07-23,444063,1,Changed mind
+2023-07-22,444120,1,Faulty
+2023-07-24,444122,1,Wrong size
+2023-07-17,444161,2,Wrong size
+2023-07-28,444174,1,Changed mind
+2023-07-20,444186,2,Changed mind
+2023-07-14,444187,2,Faulty
+2023-07-18,444189,1,Wrong size
+2023-07-29,444226,1,Changed mind
+2023-07-25,444241,1,Changed mind
+2023-07-20,444255,1,Wrong size
+2023-07-29,444283,1,Not as described
+2023-07-11,444288,1,Damaged in transit
+2023-07-23,444296,1,Not as described
+2023-07-20,444386,1,Wrong size
+2023-07-23,444389,1,Changed mind
+2023-07-17,444450,1,Faulty
+2023-07-24,444472,1,Changed mind
+2023-07-28,444484,1,Changed mind
+2023-07-13,444494,1,Changed mind
+2023-07-20,444519,1,Not as described
+2023-07-10,444524,1,Wrong size
+2023-07-19,444555,1,Faulty
+2023-07-27,444673,1,Wrong size
+2023-07-25,444730,1,Wrong size
+2023-07-19,444748,2,Not as described
+2023-07-31,444814,1,Wrong size
+2023-07-26,444817,1,Faulty
+2023-07-17,444834,1,Changed mind
+2023-07-28,444952,1,Wrong size
+2023-07-21,444969,1,Faulty
+2023-07-30,444998,2,Changed mind
+2023-07-18,445017,1,Faulty
+2023-07-23,445067,1,Faulty
+2023-07-23,445078,1,Changed mind
+2023-07-18,445108,2,Wrong size
+2023-07-24,445129,1,Wrong size
+2023-07-29,445243,1,Wrong size
+2023-07-20,445252,1,Wrong size
+2023-07-19,445289,1,Not as described
+2023-07-21,445297,1,Damaged in transit
+2023-07-30,445308,1,Changed mind
+2023-07-31,445330,1,Changed mind
+2023-07-24,445333,2,Not as described
+2023-07-18,445335,1,Faulty
+2023-07-12,445343,1,Changed mind
+2023-07-13,445352,1,Changed mind
+2023-07-19,445393,1,Wrong size
+2023-07-12,445405,1,Damaged in transit
+2023-07-18,445418,1,Wrong size
+2023-07-11,445465,1,Changed mind
+2023-07-22,445475,1,Damaged in transit
+2023-07-12,445528,1,Changed mind
+2023-07-24,445530,2,Faulty
+2023-07-17,445542,1,Faulty
+2023-07-12,445562,1,Changed mind
+2023-07-23,445576,2,Damaged in transit
+2023-07-19,445582,1,Not as described
+2023-07-13,445617,1,Faulty
+2023-07-14,445652,1,Changed mind
+2023-07-22,445671,1,Wrong size
+2023-07-30,445678,1,Not as described
+2023-07-21,445682,1,Changed mind
+2023-07-26,445753,1,Faulty
+2023-07-25,445758,1,Wrong size
+2023-07-16,445767,1,Faulty
+2023-07-26,445796,2,Faulty
+2023-07-24,445843,1,Not as described
+2023-07-16,445878,1,Changed mind
+2023-07-14,445883,1,Not as described
+2023-07-20,445886,1,Faulty
+2023-07-28,445894,1,Faulty
+2023-07-12,445906,1,Wrong size
+2023-07-21,445919,2,Wrong size
+2023-07-21,445929,1,Wrong size
+2023-07-16,445944,1,Not as described
+2023-07-26,445946,1,Wrong size
+2023-07-26,445988,1,Not as described
+2023-07-28,445994,1,Not as described
+2023-07-16,446014,1,Wrong size
+2023-07-12,446030,1,Changed mind
+2023-07-12,446071,2,Changed mind
+2023-07-26,446102,2,Damaged in transit
+2023-07-20,446213,1,Damaged in transit
+2023-07-29,446221,2,Not as described
+2023-07-21,446255,1,Changed mind
+2023-07-26,446283,1,Faulty
+2023-07-20,446477,1,Faulty
+2023-07-15,446480,1,Changed mind
+2023-07-15,446512,2,Changed mind
+2023-07-31,446531,1,Changed mind
+2023-07-25,446550,1,Not as described
+2023-07-15,446579,1,Not as described
+2023-07-27,446587,1,Wrong size
+2023-07-28,446614,1,Wrong size
+2023-07-28,446659,1,Wrong size
+2023-07-31,446660,1,Not as described
+2023-07-31,446680,1,Faulty
+2023-07-28,446683,2,Changed mind
+2023-07-26,446734,1,Faulty
+2023-07-20,446763,1,Changed mind
+2023-07-26,446783,1,Wrong size
+2023-07-19,446844,1,Not as described
+2023-07-23,446855,1,Damaged in transit
+2023-07-19,446908,1,Wrong size
+2023-07-20,446909,2,Changed mind
+2023-07-14,446940,1,Not as described
+2023-07-26,446967,1,Wrong size
+2023-07-28,447030,1,Not as described
+2023-07-24,447041,1,Wrong size
+2023-07-29,447068,2,Faulty
+2023-07-22,447070,1,Changed mind
+2023-07-23,447071,1,Changed mind
+2023-07-14,447082,1,Wrong size
+2023-07-22,447088,1,Damaged in transit
+2023-07-17,447153,1,Changed mind
+2023-07-18,447161,2,Wrong size
+2023-07-19,447191,1,Damaged in transit
+2023-07-21,447240,1,Changed mind
+2023-07-15,447357,1,Wrong size
+2023-07-29,447364,1,Wrong size
+2023-07-24,447382,1,Changed mind
+2023-07-14,447391,1,Wrong size
+2023-07-29,447408,1,Not as described
+2023-07-21,447412,1,Wrong size
+2023-07-17,447449,1,Wrong size
+2023-07-28,447560,2,Not as described
+2023-07-30,447562,2,Damaged in transit
+2023-07-16,447573,2,Changed mind
+2023-07-23,447632,1,Changed mind
+2023-07-17,447692,1,Not as described
+2023-07-25,447708,1,Not as described
+2023-07-31,447745,1,Changed mind
+2023-07-19,447752,1,Wrong size
+2023-07-24,447760,1,Faulty
+2023-07-30,447824,1,Faulty
+2023-07-29,447846,1,Not as described
+2023-07-18,447861,1,Wrong size
+2023-07-17,447929,1,Changed mind
+2023-07-29,448092,1,Changed mind
+2023-07-28,448102,1,Faulty
+2023-07-19,448119,1,Wrong size
+2023-07-27,448137,2,Not as described
+2023-07-27,448155,1,Damaged in transit
+2023-07-21,448192,2,Faulty
+2023-07-16,448197,1,Changed mind
+2023-07-15,448273,2,Wrong size
+2023-07-19,448302,1,Changed mind
+2023-07-21,448308,1,Changed mind
+2023-07-19,448455,1,Wrong size
+2023-07-19,448479,1,Changed mind
+2023-07-17,448490,2,Faulty
+2023-07-31,448545,1,Faulty
+2023-07-18,448554,2,Not as described
+2023-07-23,448585,1,Not as described
+2023-07-17,448634,1,Not as described
+2023-07-19,448731,1,Wrong size
+2023-07-22,448847,2,Not as described
+2023-07-18,448983,1,Damaged in transit
+2023-07-17,449022,1,Faulty
+2023-07-26,449056,1,Wrong size
+2023-07-29,449060,1,Wrong size
+2023-07-19,449130,2,Changed mind
+2023-07-29,449247,2,Wrong size
+2023-07-24,449335,1,Changed mind
+2023-07-30,449368,1,Wrong size
+2023-07-31,449388,1,Wrong size
+2023-07-21,449400,1,Not as described
+2023-07-25,449420,1,Wrong size
+2023-07-18,449445,1,Wrong size
+2023-07-17,449517,2,Not as described
+2023-07-26,449587,1,Damaged in transit
+2023-07-25,449645,1,Damaged in transit
+2023-07-27,449747,1,Wrong size
+2023-07-28,449765,2,Not as described
+2023-07-23,449786,2,Damaged in transit
+2023-07-22,449830,1,Changed mind
+2023-07-30,449833,2,Changed mind
+2023-07-27,449834,1,Faulty
+2023-07-31,449893,1,Not as described
+2023-07-26,449898,1,Changed mind
+2023-07-26,449958,1,Not as described
+2023-07-21,449979,2,Wrong size
+2023-07-28,450001,1,Wrong size
+2023-07-31,450018,2,Wrong size
+2023-07-31,450024,1,Faulty
+2023-07-29,450036,2,Changed mind
+2023-07-27,450058,1,Changed mind
+2023-07-31,450085,1,Faulty
+2023-07-27,450097,1,Not as described
+2023-07-29,450114,1,Changed mind
+2023-07-26,450116,1,Changed mind
+2023-07-22,450127,1,Wrong size
+2023-07-25,450145,1,Wrong size
+2023-07-31,450206,1,Wrong size
+2023-07-25,450211,1,Faulty
+2023-07-29,450249,1,Wrong size
+2023-07-23,450298,2,Not as described
+2023-07-20,450359,1,Not as described
+2023-07-19,450402,1,Not as described
+2023-07-17,450453,1,Faulty
+2023-07-27,450461,1,Damaged in transit
+2023-07-17,450471,1,Damaged in transit
+2023-07-28,450486,1,Changed mind
+2023-07-26,450490,1,Changed mind
+2023-07-20,450517,1,Not as described
+2023-07-28,450563,1,Changed mind
+2023-07-22,450573,2,Faulty
+2023-07-30,450587,2,Changed mind
+2023-07-21,450695,2,Wrong size
+2023-07-30,450735,1,Wrong size
+2023-07-24,450796,1,Not as described
+2023-07-31,450820,1,Wrong size
+2023-07-31,450900,1,Not as described
+2023-07-18,450905,1,Changed mind
+2023-07-25,450941,1,Damaged in transit
+2023-07-19,450964,1,Not as described
+2023-07-21,451084,1,Changed mind
+2023-07-20,451132,2,Wrong size
+2023-07-22,451146,1,Damaged in transit
+2023-07-27,451188,1,Changed mind
+2023-07-22,451202,1,Changed mind
+2023-07-22,451279,1,Changed mind
+2023-07-18,451297,1,Wrong size
+2023-07-31,451305,1,Faulty
+2023-07-29,451401,1,Not as described
+2023-07-21,451413,1,Wrong size
+2023-07-28,451419,1,Changed mind
+2023-07-25,451425,1,Wrong size
+2023-07-31,451465,1,Wrong size
+2023-07-24,451479,1,Not as described
+2023-07-21,451512,1,Changed mind
+2023-07-19,451539,2,Not as described
+2023-07-21,451584,1,Wrong size
+2023-07-19,451591,1,Damaged in transit
+2023-07-21,451592,2,Wrong size
+2023-07-22,451640,1,Changed mind
+2023-07-19,451721,2,Changed mind
+2023-07-28,451793,1,Changed mind
+2023-07-30,451840,2,Faulty
+2023-07-22,451870,1,Changed mind
+2023-07-25,452021,1,Changed mind
+2023-07-21,452034,1,Changed mind
+2023-07-27,452073,2,Wrong size
+2023-07-30,452150,2,Faulty
+2023-07-26,452152,1,Changed mind
+2023-07-27,452183,1,Wrong size
+2023-07-30,452190,1,Changed mind
+2023-07-21,452204,1,Not as described
+2023-07-29,452232,1,Damaged in transit
+2023-07-30,452245,1,Not as described
+2023-07-26,452363,1,Changed mind
+2023-07-29,452545,2,Wrong size
+2023-07-23,452577,1,Changed mind
+2023-07-28,452682,1,Changed mind
+2023-07-25,452745,1,Changed mind
+2023-07-29,452948,1,Wrong size
+2023-07-29,452952,1,Damaged in transit
+2023-07-26,453071,1,Wrong size
+2023-07-29,453077,1,Faulty
+2023-07-22,453093,1,Changed mind
+2023-07-23,453111,1,Damaged in transit
+2023-07-30,453148,1,Faulty
+2023-07-26,453198,2,Wrong size
+2023-07-22,453279,1,Wrong size
+2023-07-28,453293,1,Changed mind
+2023-07-25,453496,2,Wrong size
+2023-07-24,453520,2,Wrong size
+2023-07-27,453573,1,Changed mind
+2023-07-29,453590,2,Wrong size
+2023-07-24,453819,1,Not as described
+2023-07-28,453836,1,Wrong size
+2023-07-28,453887,1,Wrong size
+2023-07-29,454014,1,Wrong size
+2023-07-28,454030,1,Wrong size
+2023-07-30,454047,2,Faulty
+2023-07-29,454049,2,Faulty
+2023-07-28,454086,2,Not as described
+2023-07-25,454126,1,Wrong size
+2023-07-28,454229,1,Changed mind
+2023-07-23,454377,2,Changed mind
+2023-07-31,454391,2,Wrong size
+2023-07-29,454427,1,Changed mind
+2023-07-29,454467,1,Not as described
+2023-07-28,454497,1,Faulty
+2023-07-23,454524,1,Changed mind
+2023-07-28,454530,1,Not as described
+2023-07-29,454613,1,Faulty
+2023-07-27,454696,1,Damaged in transit
+2023-07-25,454705,2,Not as described
+2023-07-28,454913,2,Wrong size
+2023-07-30,454981,2,Not as described
+2023-07-27,455068,1,Faulty
+2023-07-24,455287,2,Changed mind
+2023-07-28,455397,1,Changed mind
+2023-07-31,455423,1,Changed mind
+2023-07-25,455429,1,Faulty
+2023-07-28,455454,1,Faulty
+2023-07-30,455517,1,Not as described
+2023-07-27,455731,2,Changed mind
+2023-07-29,455737,2,Faulty
+2023-07-26,455985,1,Wrong size
+2023-07-29,456017,2,Wrong size
+2023-07-31,456020,1,Wrong size
+2023-07-26,456263,1,Wrong size
+2023-07-31,456269,1,Faulty
+2023-07-26,456354,1,Wrong size
+2023-07-30,456403,1,Wrong size
+2023-07-26,456492,1,Not as described
+2023-07-27,456602,1,Changed mind
+2023-07-30,456677,1,Not as described
+2023-07-27,456684,1,Wrong size
+2023-07-30,456875,1,Wrong size
+2023-07-27,456883,2,Changed mind
+2023-07-28,456910,1,Wrong size
+2023-07-27,457130,1,Not as described
+2023-07-27,457187,1,Changed mind
+2023-07-29,457206,1,Changed mind
+2023-07-27,457275,1,Changed mind
+2023-07-29,457567,2,Changed mind
+2023-07-28,457718,2,Wrong size
+2023-07-31,457841,1,Wrong size
+2023-07-29,457887,1,Faulty
+2023-07-28,458045,1,Damaged in transit
+2023-07-31,458143,1,Faulty
+2023-07-31,458268,1,Changed mind
+2023-07-31,458455,1,Faulty
+2023-07-29,458627,2,Not as described
+2023-07-31,458749,1,Faulty
+2023-07-29,458780,1,Faulty
+2023-07-31,459364,2,Wrong size
+2023-07-31,459674,1,Wrong size
+2023-07-31,459937,1,Faulty
+2023-07-31,459954,1,Wrong size
+2023-07-31,460385,2,Changed mind

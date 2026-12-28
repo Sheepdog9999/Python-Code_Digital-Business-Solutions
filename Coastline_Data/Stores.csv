@@ -1,0 +1,20 @@
+StoreID,StoreName,State,Country,Currency,StoreType,Manager,OpenDate,FloorAreaSqm,Latitude,Longitude,ManagerEmail
+1,Sydney CBD,NSW,Australia,AUD,Metro,Olivia Chen,01/03/2015,820,-33.8688,151.2093,olivia.chen@coastline-demo.com
+2,Parramatta,NSW,Australia,AUD,Metro,James Walker,01/08/2017,640,-33.815,151.0011,james.walker@coastline-demo.com
+3,Newcastle,NSW,Australia,AUD,Regional,Priya Nair,01/05/2018,520,-32.9283,151.7817,priya.nair@coastline-demo.com
+4,Melbourne Central,VIC,Australia,AUD,Metro,Liam O'Connor,01/11/2014,900,-37.8136,144.9631,liam.oconnor@coastline-demo.com
+5,Geelong,VIC,Australia,AUD,Regional,Sarah Kim,01/02/2019,480,-38.1499,144.3617,sarah.kim@coastline-demo.com
+6,Ballarat,VIC,Australia,AUD,Regional,Tom Hughes,01/09/2020,400,-37.5622,143.8503,tom.hughes@coastline-demo.com
+7,Brisbane City,QLD,Australia,AUD,Metro,Emma Davis,01/04/2016,760,-27.4698,153.0251,emma.davis@coastline-demo.com
+8,Gold Coast,QLD,Australia,AUD,Metro,Noah Brown,01/10/2018,700,-28.0167,153.4,noah.brown@coastline-demo.com
+9,Cairns,QLD,Australia,AUD,Regional,Chloe Wilson,01/03/2021,420,-16.9186,145.7781,chloe.wilson@coastline-demo.com
+10,Perth,WA,Australia,AUD,Metro,Jack Taylor,01/07/2016,740,-31.9505,115.8605,jack.taylor@coastline-demo.com
+11,Fremantle,WA,Australia,AUD,Regional,Mia Anderson,01/09/2023,450,-32.0569,115.7439,mia.anderson@coastline-demo.com
+12,Adelaide,SA,Australia,AUD,Metro,Daniel Ross,01/02/2017,680,-34.9285,138.6007,daniel.ross@coastline-demo.com
+13,Hobart,TAS,Australia,AUD,Regional,Grace Lee,01/11/2019,430,-42.8821,147.3272,grace.lee@coastline-demo.com
+14,Canberra,ACT,Australia,AUD,Metro,Ethan Martin,01/03/2018,560,-35.2809,149.13,ethan.martin@coastline-demo.com
+15,Darwin,NT,Australia,AUD,Regional,Ava Thompson,01/06/2022,380,-12.4634,130.8456,ava.thompson@coastline-demo.com
+16,Auckland,Auckland,New Zealand,NZD,Metro,Lucas Fischer,01/02/2020,700,-36.8485,174.7633,lucas.fischer@coastline-demo.com
+17,Wellington,Wellington,New Zealand,NZD,Metro,Sophie Laurent,01/01/2021,520,-41.2865,174.7762,sophie.laurent@coastline-demo.com
+18,Christchurch,Canterbury,New Zealand,NZD,Regional,Oliver Hughes,01/04/2024,500,-43.5321,172.6362,oliver.hughes@coastline-demo.com
+99,Online,Online,Australia,AUD,Online,Digital Team,01/01/2015,0,,,digital.team@coastline-demo.com

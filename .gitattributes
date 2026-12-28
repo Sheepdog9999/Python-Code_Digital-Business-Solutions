@@ -1,0 +1,2 @@
+# Keep the dataset files exactly as supplied (no line-ending changes)
+Coastline_Data/** -text
