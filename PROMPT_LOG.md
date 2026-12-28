@@ -69,6 +69,14 @@ Made `Groceries_MBA_Presentation.pptx` (6 slides) and `TALKING_POINTS.md`.
 **Response:** Wrote `app.py`, which reuses the saved model and `recommend()`. Changed `evaluate.py` to also save its
 results to `accuracy.json`, so the page can show them. Tested 30 baskets: the page matched `recommend()` every time.
 
+## Prompts 13-14
+> Push it
+
+> The dashboard's not working
+
+**Response:** Uploaded the demo page to GitHub. Later, the page itself started without errors, but no copy was running.
+Added `start_demo.bat`, which starts the page with a double-click. The Python code did not change.
+
 ## Changes the group made to the AI's code
 
 | File and line | What we changed | Why |
