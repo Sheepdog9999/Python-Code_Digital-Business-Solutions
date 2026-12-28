@@ -45,6 +45,30 @@ Choices the AI made, for the group to review:
 **Response:** Added explanatory comments to all three scripts. The logic did not change: the rules and test results are identical.
 Made `Groceries_MBA_Presentation.pptx` (6 slides) and `TALKING_POINTS.md`.
 
+## Prompts 6-10 (finding and uploading the files)
+> Where can I see the codes that you have worked on?
+
+> You could push it onto my Github
+
+> Not yet
+
+> [Repository link] - here you go
+
+> Amazing
+
+**Response:** Explained where the files are and uploaded them to a private GitHub repository. No code changed.
+
+## Prompt 11
+> Do you think we should build a dashboard using the same python codes for this?
+
+**Response:** Suggested one simple Streamlit page instead of a full dashboard. No code.
+
+## Prompt 12
+> Yes, build the one-page Streamlit demo
+
+**Response:** Wrote `app.py`, which reuses the saved model and `recommend()`. Changed `evaluate.py` to also save its
+results to `accuracy.json`, so the page can show them. Tested 30 baskets: the page matched `recommend()` every time.
+
 ## Changes the group made to the AI's code
 
 | File and line | What we changed | Why |

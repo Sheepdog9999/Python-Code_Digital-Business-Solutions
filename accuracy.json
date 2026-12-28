@@ -1,0 +1,8 @@
+{
+  "tests": 3892,
+  "accuracy": {
+    "rules, ranked by confidence": 0.14388489208633093,
+    "rules, ranked by lift": 0.10046248715313463,
+    "best sellers only": 0.14568345323741008
+  }
+}

@@ -1,0 +1,14 @@
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#2F7D57"
+textColor = "#1E2B25"
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+address = "localhost"
+showEmailPrompt = false

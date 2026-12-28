@@ -7,7 +7,9 @@ rest, and see if the hidden item is one of them. Members are split into 5 groups
 train on 4, test on the 5th, and repeat until every group has been tested
 (this is called 5-fold cross-validation).
 """
+import json
 import random
+from pathlib import Path
 
 from recommend import recommend
 from train_model import load_and_clean, make_baskets, train
@@ -45,3 +47,7 @@ for fold in range(5):
 print(f"\nHidden item found in the 2 suggestions ({tests:,} tests):")
 for name, h in hits.items():
     print(f"  {name:<30}{h / tests:.1%}")
+
+# Save the results so the demo page (app.py) can show them
+results = {"tests": tests, "accuracy": {name: h / tests for name, h in hits.items()}}
+(Path(__file__).parent / "accuracy.json").write_text(json.dumps(results, indent=2))
